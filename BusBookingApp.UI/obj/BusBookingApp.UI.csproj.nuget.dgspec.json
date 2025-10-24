@@ -1,0 +1,230 @@
+{
+  "format": 1,
+  "restore": {
+    "D:\\лаби\\ТехнологіїРозробкиПрограмногоЗабезпечення\\TRPZ\\BusBookingApp.UI\\BusBookingApp.UI.csproj": {}
+  },
+  "projects": {
+    "D:\\лаби\\ТехнологіїРозробкиПрограмногоЗабезпечення\\TRPZ\\BusBookingApp.BLL\\BusBookingApp.BLL.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "D:\\лаби\\ТехнологіїРозробкиПрограмногоЗабезпечення\\TRPZ\\BusBookingApp.BLL\\BusBookingApp.BLL.csproj",
+        "projectName": "BusBookingApp.BLL",
+        "projectPath": "D:\\лаби\\ТехнологіїРозробкиПрограмногоЗабезпечення\\TRPZ\\BusBookingApp.BLL\\BusBookingApp.BLL.csproj",
+        "packagesPath": "C:\\Users\\ivvad\\.nuget\\packages\\",
+        "outputPath": "D:\\лаби\\ТехнологіїРозробкиПрограмногоЗабезпечення\\TRPZ\\BusBookingApp.BLL\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\ivvad\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "D:\\лаби\\ТехнологіїРозробкиПрограмногоЗабезпечення\\TRPZ\\BusBookingApp.DAL\\BusBookingApp.DAL.csproj": {
+                "projectPath": "D:\\лаби\\ТехнологіїРозробкиПрограмногоЗабезпечення\\TRPZ\\BusBookingApp.DAL\\BusBookingApp.DAL.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Dapper": {
+              "target": "Package",
+              "version": "[2.1.66, )"
+            },
+            "MySqlConnector": {
+              "target": "Package",
+              "version": "[2.4.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.404/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "D:\\лаби\\ТехнологіїРозробкиПрограмногоЗабезпечення\\TRPZ\\BusBookingApp.DAL\\BusBookingApp.DAL.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "D:\\лаби\\ТехнологіїРозробкиПрограмногоЗабезпечення\\TRPZ\\BusBookingApp.DAL\\BusBookingApp.DAL.csproj",
+        "projectName": "BusBookingApp.DAL",
+        "projectPath": "D:\\лаби\\ТехнологіїРозробкиПрограмногоЗабезпечення\\TRPZ\\BusBookingApp.DAL\\BusBookingApp.DAL.csproj",
+        "packagesPath": "C:\\Users\\ivvad\\.nuget\\packages\\",
+        "outputPath": "D:\\лаби\\ТехнологіїРозробкиПрограмногоЗабезпечення\\TRPZ\\BusBookingApp.DAL\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\ivvad\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Dapper": {
+              "target": "Package",
+              "version": "[2.1.66, )"
+            },
+            "MySql.Data": {
+              "target": "Package",
+              "version": "[9.5.0, )"
+            },
+            "MySqlConnector": {
+              "target": "Package",
+              "version": "[2.4.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.404/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "D:\\лаби\\ТехнологіїРозробкиПрограмногоЗабезпечення\\TRPZ\\BusBookingApp.UI\\BusBookingApp.UI.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "D:\\лаби\\ТехнологіїРозробкиПрограмногоЗабезпечення\\TRPZ\\BusBookingApp.UI\\BusBookingApp.UI.csproj",
+        "projectName": "BusBookingApp.UI",
+        "projectPath": "D:\\лаби\\ТехнологіїРозробкиПрограмногоЗабезпечення\\TRPZ\\BusBookingApp.UI\\BusBookingApp.UI.csproj",
+        "packagesPath": "C:\\Users\\ivvad\\.nuget\\packages\\",
+        "outputPath": "D:\\лаби\\ТехнологіїРозробкиПрограмногоЗабезпечення\\TRPZ\\BusBookingApp.UI\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\ivvad\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "D:\\лаби\\ТехнологіїРозробкиПрограмногоЗабезпечення\\TRPZ\\BusBookingApp.BLL\\BusBookingApp.BLL.csproj": {
+                "projectPath": "D:\\лаби\\ТехнологіїРозробкиПрограмногоЗабезпечення\\TRPZ\\BusBookingApp.BLL\\BusBookingApp.BLL.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Dapper": {
+              "target": "Package",
+              "version": "[2.1.66, )"
+            },
+            "MySqlConnector": {
+              "target": "Package",
+              "version": "[2.4.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.404/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}
