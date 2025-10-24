@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("BusBookingApp.UI")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+0dd98557879903ba26672166adf32324286557d0")]
 [assembly: System.Reflection.AssemblyProductAttribute("BusBookingApp.UI")]
 [assembly: System.Reflection.AssemblyTitleAttribute("BusBookingApp.UI")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
