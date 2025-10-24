@@ -1,5 +1,0 @@
-D:\лаби\ТехнологіїРозробкиПрограмногоЗабезпечення\TRPZ\BusBookingApp.UI\obj\Debug\net7.0\BusBookingApp.UI.csproj.AssemblyReference.cache
-D:\лаби\ТехнологіїРозробкиПрограмногоЗабезпечення\TRPZ\BusBookingApp.UI\obj\Debug\net7.0\BusBookingApp.UI.GeneratedMSBuildEditorConfig.editorconfig
-D:\лаби\ТехнологіїРозробкиПрограмногоЗабезпечення\TRPZ\BusBookingApp.UI\obj\Debug\net7.0\BusBookingApp.UI.AssemblyInfoInputs.cache
-D:\лаби\ТехнологіїРозробкиПрограмногоЗабезпечення\TRPZ\BusBookingApp.UI\obj\Debug\net7.0\BusBookingApp.UI.AssemblyInfo.cs
-D:\лаби\ТехнологіїРозробкиПрограмногоЗабезпечення\TRPZ\BusBookingApp.UI\obj\Debug\net7.0\BusBookingApp.UI.csproj.CoreCompileInputs.cache
